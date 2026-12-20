@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/env"
 )
 
 // Clock turns the wall clock into room time for one session.

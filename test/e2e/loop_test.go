@@ -24,8 +24,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/buildsim"
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/buildsim"
+	"github.com/01eng/smart-ventilation/internal/message"
 )
 
 // Addresses and names of the running stack, as docker-compose.yml and sim.env set them.

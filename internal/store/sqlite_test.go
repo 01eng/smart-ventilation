@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/message"
 )
 
 // The time the tests place their readings around.

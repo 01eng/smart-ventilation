@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/schemas"
+	"github.com/01eng/smart-ventilation/schemas"
 )
 
 func TestEveryMessageMatchesItsSchema(t *testing.T) {

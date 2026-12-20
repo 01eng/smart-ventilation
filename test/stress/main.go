@@ -17,8 +17,8 @@ import (
 
 	mqtt "github.com/eclipse/paho.mqtt.golang"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
-	"github.com/OscarEngelmark/smart-ventilation/internal/mqttclient"
+	"github.com/01eng/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/mqttclient"
 )
 
 // room is the made-up room every reading is for.

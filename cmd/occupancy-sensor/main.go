@@ -10,12 +10,12 @@ import (
 
 	mqtt "github.com/eclipse/paho.mqtt.golang"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/buildsim"
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
-	"github.com/OscarEngelmark/smart-ventilation/internal/mqttclient"
-	"github.com/OscarEngelmark/smart-ventilation/internal/roomtime"
-	"github.com/OscarEngelmark/smart-ventilation/internal/shutdown"
+	"github.com/01eng/smart-ventilation/internal/buildsim"
+	"github.com/01eng/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/mqttclient"
+	"github.com/01eng/smart-ventilation/internal/roomtime"
+	"github.com/01eng/smart-ventilation/internal/shutdown"
 )
 
 // publisher is what one reading needs: the room it counts, the device it

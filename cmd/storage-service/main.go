@@ -17,12 +17,12 @@ import (
 	mqtt "github.com/eclipse/paho.mqtt.golang"
 	"github.com/santhosh-tekuri/jsonschema/v6"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
-	"github.com/OscarEngelmark/smart-ventilation/internal/mqttclient"
-	"github.com/OscarEngelmark/smart-ventilation/internal/shutdown"
-	"github.com/OscarEngelmark/smart-ventilation/internal/store"
-	"github.com/OscarEngelmark/smart-ventilation/schemas"
+	"github.com/01eng/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/mqttclient"
+	"github.com/01eng/smart-ventilation/internal/shutdown"
+	"github.com/01eng/smart-ventilation/internal/store"
+	"github.com/01eng/smart-ventilation/schemas"
 )
 
 // payloadSchemas holds the schema each incoming message is checked against

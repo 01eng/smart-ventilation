@@ -13,9 +13,9 @@ import (
 	"net/http/httputil"
 	"net/url"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
-	"github.com/OscarEngelmark/smart-ventilation/internal/roomtime"
-	"github.com/OscarEngelmark/smart-ventilation/internal/shutdown"
+	"github.com/01eng/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/roomtime"
+	"github.com/01eng/smart-ventilation/internal/shutdown"
 )
 
 //go:embed static

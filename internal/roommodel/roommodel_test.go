@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/co2"
+	"github.com/01eng/smart-ventilation/internal/co2"
 )
 
 // A125's values in the physical model (project_notes.md §6); only the test knows them.

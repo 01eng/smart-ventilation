@@ -12,12 +12,12 @@ import (
 	"log"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/buildsim"
-	"github.com/OscarEngelmark/smart-ventilation/internal/co2"
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
-	"github.com/OscarEngelmark/smart-ventilation/internal/room"
-	"github.com/OscarEngelmark/smart-ventilation/internal/roomtime"
-	"github.com/OscarEngelmark/smart-ventilation/internal/shutdown"
+	"github.com/01eng/smart-ventilation/internal/buildsim"
+	"github.com/01eng/smart-ventilation/internal/co2"
+	"github.com/01eng/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/room"
+	"github.com/01eng/smart-ventilation/internal/roomtime"
+	"github.com/01eng/smart-ventilation/internal/shutdown"
 )
 
 // model is what one cycle needs: the room's parameters, and the devices its

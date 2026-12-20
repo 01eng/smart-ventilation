@@ -12,7 +12,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/massbalance"
+	"github.com/01eng/smart-ventilation/internal/massbalance"
 )
 
 // Sample is one stored value and the time it was taken. A head count or a

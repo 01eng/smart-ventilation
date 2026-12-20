@@ -8,7 +8,7 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/message"
 )
 
 // SQLiteStore is the current implementation of Store, backed by a local

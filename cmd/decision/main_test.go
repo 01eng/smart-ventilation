@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
-	"github.com/OscarEngelmark/smart-ventilation/internal/planner"
+	"github.com/01eng/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/planner"
 )
 
 func TestCO2ReadingWithoutPPMIsDropped(t *testing.T) {

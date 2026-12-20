@@ -22,14 +22,14 @@ import (
 	mqtt "github.com/eclipse/paho.mqtt.golang"
 	"github.com/santhosh-tekuri/jsonschema/v6"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
-	"github.com/OscarEngelmark/smart-ventilation/internal/mqttclient"
-	"github.com/OscarEngelmark/smart-ventilation/internal/planner"
-	"github.com/OscarEngelmark/smart-ventilation/internal/roommodel"
-	"github.com/OscarEngelmark/smart-ventilation/internal/roomtime"
-	"github.com/OscarEngelmark/smart-ventilation/internal/shutdown"
-	"github.com/OscarEngelmark/smart-ventilation/schemas"
+	"github.com/01eng/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/mqttclient"
+	"github.com/01eng/smart-ventilation/internal/planner"
+	"github.com/01eng/smart-ventilation/internal/roommodel"
+	"github.com/01eng/smart-ventilation/internal/roomtime"
+	"github.com/01eng/smart-ventilation/internal/shutdown"
+	"github.com/01eng/smart-ventilation/schemas"
 )
 
 // inputs is the latest of each message the decision is made from. A nil

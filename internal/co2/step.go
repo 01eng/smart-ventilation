@@ -6,7 +6,7 @@ package co2
 import (
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/massbalance"
+	"github.com/01eng/smart-ventilation/internal/massbalance"
 )
 
 // Step advances the mass balance V*dC/dt = G*N - Q*(C - Cout) by dt and

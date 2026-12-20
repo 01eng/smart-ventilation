@@ -1,4 +1,4 @@
-module github.com/OscarEngelmark/smart-ventilation
+module github.com/01eng/smart-ventilation
 
 go 1.25.0
 

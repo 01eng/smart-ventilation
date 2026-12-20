@@ -9,7 +9,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/message"
+	"github.com/01eng/smart-ventilation/internal/message"
 )
 
 // Store is the only way any component may persist a reading, occupancy count,

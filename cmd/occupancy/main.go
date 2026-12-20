@@ -12,12 +12,12 @@ import (
 	// The image carries no timezone database, so TZ is otherwise ignored.
 	_ "time/tzdata"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/buildsim"
-	"github.com/OscarEngelmark/smart-ventilation/internal/env"
-	"github.com/OscarEngelmark/smart-ventilation/internal/occupancy"
-	"github.com/OscarEngelmark/smart-ventilation/internal/room"
-	"github.com/OscarEngelmark/smart-ventilation/internal/roomtime"
-	"github.com/OscarEngelmark/smart-ventilation/internal/shutdown"
+	"github.com/01eng/smart-ventilation/internal/buildsim"
+	"github.com/01eng/smart-ventilation/internal/env"
+	"github.com/01eng/smart-ventilation/internal/occupancy"
+	"github.com/01eng/smart-ventilation/internal/room"
+	"github.com/01eng/smart-ventilation/internal/roomtime"
+	"github.com/01eng/smart-ventilation/internal/shutdown"
 )
 
 func main() {

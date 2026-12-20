@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/roommodel"
+	"github.com/01eng/smart-ventilation/internal/roommodel"
 )
 
 // a125 is the room model close to what the fit finds for A125.

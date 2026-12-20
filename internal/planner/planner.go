@@ -8,7 +8,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/OscarEngelmark/smart-ventilation/internal/roommodel"
+	"github.com/01eng/smart-ventilation/internal/roommodel"
 )
 
 // Settings are the plan's fixed values.
